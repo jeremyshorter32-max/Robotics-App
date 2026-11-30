@@ -53,10 +53,6 @@ window.FLEET_DATA = {
     "label": "Live"
    },
    {
-    "key": "sites_testing",
-    "label": "Testing"
-   },
-   {
     "key": "sites_planned",
     "label": "Awaiting approval"
    },

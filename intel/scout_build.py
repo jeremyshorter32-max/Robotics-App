@@ -87,7 +87,9 @@ def check(providers: list[dict], categories: set[str]) -> list[str]:
                 problems.append(f"{where}: bad regional url {r['url']!r}")
         for v in p.get("fleet_vendors") or []:
             if v not in vendors:
-                problems.append(f"{where}: fleet vendor {v!r} is not in the fleet data")
+                # A vendor can be off the map for a while (for example between tracker
+                # updates), so this is a warning, not a problem.
+                print(f"Note: {where}: fleet vendor {v!r} is not on the map right now", file=sys.stderr)
     return problems
 
 

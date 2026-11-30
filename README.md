@@ -18,6 +18,7 @@ Add `?view=desktop` to the address to force the desktop layout on a phone, or `?
 | `assets/fonts/`, `assets/img/` | Poppins font files, logo, map icons. |
 | `netlify.toml` | Netlify settings (no build step). |
 | `intel.html` | **Market Pulse**: weekly robotics market intelligence feed (works on desktop and phone). |
+| `data/archive/` | Earlier versions of the fleet data, kept for reference and not loaded by the site. `fleet-data-226-units-2026-11-30.js` is the 226-unit dataset replaced on 30 Nov 2026 by the confirmed 133 active robots. |
 | `data/intel-feed.json`, `data/intel-feed.js` | Market Pulse editions. Written by the weekly job; don't edit by hand. |
 | `scout.html` | **Market Scout**: chat-style scouting. Ask about a technology or problem and get a scout brief (desktop and phone). |
 | `scout-library.html` | **Provider memory**: every provider Scout has researched, with filters, matrix, compare and scoring. |

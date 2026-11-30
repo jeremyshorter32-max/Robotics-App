@@ -1,7 +1,7 @@
 /* ==========================================================================
    FLEET DATA. Edit this object only; every total is calculated from fleet.
-   Source: Aldar robot count tracker, 30 Nov 2026 (133 active robots, cleaning
-   core). The earlier 226-unit dataset is archived, unused, in
+   Source: Aldar robot count tracker, 30 Nov 2026 (157 robots: 133 active,
+   24 on site awaiting approvals). The earlier 226-unit dataset is archived, unused, in
    data/archive/fleet-data-226-units-2026-11-30.js.
    Each row in fleet is one DEPLOYMENT: one robot use case at one site.
    All totals count deployments. "init" marks rows that are the same
@@ -28,6 +28,8 @@
      Optional "section": which tab of the Watch deployments gallery it sits
      in (ids from meta.video_sections; default = the first section). A
      section with no videos shows its "coming_soon" message.
+   pending_approval = true -> robots are on site but not yet operating,
+     pending approvals (status "planned"); the detail card says so.
    coord_approx = true -> map point estimated, confirm location.
    Districts: OpenStreetMap outlines (Nominatim, ODbL), lightly simplified.
    Al Reem Island (island outline), Al Raha (administrative area, shown as
@@ -40,7 +42,7 @@
    ========================================================================== */
 window.FLEET_DATA = {
  "meta": {
-  "tagline": "Aldar's view of {units} active robots across its portfolio: what's live, asset by asset.",
+  "tagline": "Aldar's view of {units} robots across its portfolio: what's live, and what's on site awaiting approvals, asset by asset.",
   "metrics": [
    {
     "key": "sites",
@@ -56,7 +58,7 @@ window.FLEET_DATA = {
    },
    {
     "key": "sites_planned",
-    "label": "Planned"
+    "label": "Awaiting approval"
    },
    {
     "key": "districts",
@@ -68,7 +70,7 @@ window.FLEET_DATA = {
    }
   ],
   "data_as_of": "30 Nov 2026",
-  "source": "Aldar robot count tracker, 30 Nov 2026: 133 active robots in the cleaning core. The earlier dataset (226 units, 55 deployments) is archived in data/archive/fleet-data-226-units-2026-11-30.js.",
+  "source": "Aldar robot count tracker, 30 Nov 2026: 157 robots, of which 133 are active and 24 are on site awaiting approvals. The earlier dataset (226 units, 55 deployments) is archived in data/archive/fleet-data-226-units-2026-11-30.js.",
   "video_sections": [
    {
     "id": "residential-commercial",
@@ -4534,6 +4536,72 @@ window.FLEET_DATA = {
    "lng": 55.3584,
    "label_side": "right",
    "coord_approx": true
+  },
+  {
+   "id": "aldar-hq",
+   "name": "Aldar HQ",
+   "short": "Aldar HQ",
+   "district_id": "alraha",
+   "asset_type": "Commercial",
+   "lat": 24.4497,
+   "lng": 54.6091,
+   "label_side": "right",
+   "coord_approx": true
+  },
+  {
+   "id": "masdar-city",
+   "name": "Masdar City",
+   "short": "Masdar City",
+   "district_id": "khalifa",
+   "asset_type": "Commercial",
+   "lat": 24.4292,
+   "lng": 54.6183,
+   "label_side": "right",
+   "coord_approx": true
+  },
+  {
+   "id": "saadiyat-grove",
+   "name": "Saadiyat Grove",
+   "short": "Saadiyat Grove",
+   "district_id": "saadiyat",
+   "asset_type": "Mixed-use",
+   "lat": 24.5355,
+   "lng": 54.4036,
+   "label_side": "left",
+   "coord_approx": true
+  },
+  {
+   "id": "shams-boutik",
+   "name": "Shams Boutik",
+   "short": "Shams Boutik",
+   "district_id": "alreem",
+   "asset_type": "Retail",
+   "lat": 24.4943,
+   "lng": 54.4083,
+   "label_side": "right",
+   "coord_approx": false
+  },
+  {
+   "id": "muneera-retail",
+   "name": "Muneera Retail (Al Muneera Beach Plaza)",
+   "short": "Muneera Retail",
+   "district_id": "alraha",
+   "asset_type": "Retail",
+   "lat": 24.452,
+   "lng": 54.6047,
+   "label_side": "right",
+   "coord_approx": false
+  },
+  {
+   "id": "gardens-plaza",
+   "name": "Gardens Plaza",
+   "short": "Gardens Plaza",
+   "district_id": "khalifa",
+   "asset_type": "Retail",
+   "lat": 24.432,
+   "lng": 54.5667,
+   "label_side": "right",
+   "coord_approx": false
   }
  ],
  "fleet": [
@@ -5124,6 +5192,174 @@ window.FLEET_DATA = {
    "update": "",
    "description": "Autonomous floor cleaning at Noya Plaza (Community Retail): 5 robots active.",
    "next_steps": ""
+  },
+  {
+   "id": "09c",
+   "init": "09",
+   "category": "Districts and Communities",
+   "use_case": "Floor Scrubbing and Sweeping",
+   "robot_type": "cleaning",
+   "vendor": "Pudu",
+   "model": "4× cleaning robots (model mix to be confirmed)",
+   "asset_id": "aldar-hq",
+   "owner": "Ajay Almeida",
+   "tracker_status": "On site, not yet operating: pending approvals (robot count tracker, 30 Nov 2026)",
+   "status": "planned",
+   "stage": "",
+   "entity": "Aldar Estates",
+   "funded_by": "Vendor",
+   "update": "• No outstanding blockers\n• Contract terms agreed; aligned with payback period\n• Plan: scale all cleaning robots across multiple assets",
+   "description": "4 cleaning robots are on site at Aldar HQ (Aldar Estates) but not yet operating, pending approvals.",
+   "next_steps": "",
+   "units": 4,
+   "pending_approval": true
+  },
+  {
+   "id": "C01",
+   "init": "CLEAN",
+   "category": "Commercial",
+   "use_case": "Floor Scrubbing and Sweeping",
+   "robot_type": "cleaning",
+   "vendor": "Pudu",
+   "model": "5× cleaning robots (model mix to be confirmed)",
+   "asset_id": "aldar-square",
+   "owner": "",
+   "tracker_status": "On site, not yet operating: pending approvals (robot count tracker, 30 Nov 2026)",
+   "status": "planned",
+   "stage": "",
+   "entity": "Commercial",
+   "funded_by": "",
+   "units": 5,
+   "update": "",
+   "description": "5 cleaning robots are on site at Aldar Square (Commercial) but not yet operating, pending approvals.",
+   "next_steps": "",
+   "pending_approval": true
+  },
+  {
+   "id": "C02",
+   "init": "CLEAN",
+   "category": "Commercial",
+   "use_case": "Floor Scrubbing and Sweeping",
+   "robot_type": "cleaning",
+   "vendor": "Pudu",
+   "model": "4× cleaning robots (model mix to be confirmed)",
+   "asset_id": "masdar-city",
+   "owner": "",
+   "tracker_status": "On site, not yet operating: pending approvals (robot count tracker, 30 Nov 2026)",
+   "status": "planned",
+   "stage": "",
+   "entity": "Commercial",
+   "funded_by": "",
+   "units": 4,
+   "update": "",
+   "description": "4 cleaning robots are on site at Masdar City (Commercial) but not yet operating, pending approvals.",
+   "next_steps": "",
+   "pending_approval": true
+  },
+  {
+   "id": "C27",
+   "init": "CLEAN",
+   "category": "OA Residential",
+   "use_case": "Floor Scrubbing and Sweeping",
+   "robot_type": "cleaning",
+   "vendor": "Pudu",
+   "model": "2× cleaning robots (model mix to be confirmed)",
+   "asset_id": "saadiyat-grove",
+   "owner": "",
+   "tracker_status": "On site, not yet operating: pending approvals (robot count tracker, 30 Nov 2026)",
+   "status": "planned",
+   "stage": "",
+   "entity": "OA Residential",
+   "funded_by": "",
+   "units": 2,
+   "update": "",
+   "description": "2 cleaning robots are on site at Saadiyat Grove (OA Residential) but not yet operating, pending approvals.",
+   "next_steps": "",
+   "pending_approval": true
+  },
+  {
+   "id": "C35",
+   "init": "CLEAN",
+   "category": "Community Retail",
+   "use_case": "Floor Scrubbing and Sweeping",
+   "robot_type": "cleaning",
+   "vendor": "Pudu",
+   "model": "4× cleaning robots (model mix to be confirmed)",
+   "asset_id": "shams-boutik",
+   "owner": "",
+   "tracker_status": "On site, not yet operating: pending approvals (robot count tracker, 30 Nov 2026)",
+   "status": "planned",
+   "stage": "",
+   "entity": "Community Retail",
+   "funded_by": "",
+   "units": 4,
+   "update": "",
+   "description": "4 cleaning robots are on site at Shams Boutik (Community Retail) but not yet operating, pending approvals.",
+   "next_steps": "",
+   "pending_approval": true
+  },
+  {
+   "id": "C36",
+   "init": "CLEAN",
+   "category": "Community Retail",
+   "use_case": "Floor Scrubbing and Sweeping",
+   "robot_type": "cleaning",
+   "vendor": "Pudu",
+   "model": "1× cleaning robots (model mix to be confirmed)",
+   "asset_id": "eastern-mangroves",
+   "owner": "",
+   "tracker_status": "On site, not yet operating: pending approvals (robot count tracker, 30 Nov 2026)",
+   "status": "planned",
+   "stage": "",
+   "entity": "Community Retail",
+   "funded_by": "",
+   "units": 1,
+   "update": "",
+   "description": "1 cleaning robot is on site at Eastern Mangroves (Community Retail) but not yet operating, pending approvals.",
+   "next_steps": "",
+   "pending_approval": true
+  },
+  {
+   "id": "C37",
+   "init": "CLEAN",
+   "category": "Community Retail",
+   "use_case": "Floor Scrubbing and Sweeping",
+   "robot_type": "cleaning",
+   "vendor": "Pudu",
+   "model": "2× cleaning robots (model mix to be confirmed)",
+   "asset_id": "muneera-retail",
+   "owner": "",
+   "tracker_status": "On site, not yet operating: pending approvals (robot count tracker, 30 Nov 2026)",
+   "status": "planned",
+   "stage": "",
+   "entity": "Community Retail",
+   "funded_by": "",
+   "units": 2,
+   "update": "",
+   "description": "2 cleaning robots are on site at Muneera Retail (Al Muneera Beach Plaza) (Community Retail) but not yet operating, pending approvals.",
+   "next_steps": "",
+   "pending_approval": true
+  },
+  {
+   "id": "C38",
+   "init": "CLEAN",
+   "category": "Community Retail",
+   "use_case": "Floor Scrubbing and Sweeping",
+   "robot_type": "cleaning",
+   "vendor": "Pudu",
+   "model": "2× cleaning robots (model mix to be confirmed)",
+   "asset_id": "gardens-plaza",
+   "owner": "",
+   "tracker_status": "On site, not yet operating: pending approvals (robot count tracker, 30 Nov 2026)",
+   "status": "planned",
+   "stage": "",
+   "entity": "Community Retail",
+   "funded_by": "",
+   "units": 2,
+   "update": "",
+   "description": "2 cleaning robots are on site at Gardens Plaza (Community Retail) but not yet operating, pending approvals.",
+   "next_steps": "",
+   "pending_approval": true
   }
  ]
 };

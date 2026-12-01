@@ -67,7 +67,7 @@ window.FLEET_DATA = {
    }
   ],
   "data_as_of": "30 Nov 2026",
-  "source": "Aldar robot count tracker, 30 Nov 2026: 157 robots, of which 133 are active and 24 are on site awaiting approvals. The earlier dataset (226 units, 55 deployments) is archived in data/archive/fleet-data-226-units-2026-11-30.js.",
+  "source": "Aldar robot count tracker, 30 Nov 2026 (an internal spreadsheet kept by the robotics team, not published). Every robot count is calculated from the deployment entries, so totals are always current: cleaning-core robots plus specialist robots, each live or on site awaiting approval. The earlier dataset (226 units, 55 deployments) is archived in data/archive/fleet-data-226-units-2026-11-30.js.",
   "video_sections": [
    {
     "id": "residential-commercial",

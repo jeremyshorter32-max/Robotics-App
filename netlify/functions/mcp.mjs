@@ -4,7 +4,7 @@
 // every request, so whatever is live on the site is what agents get.
 
 const PROTOCOL_VERSIONS = ["2025-06-18", "2025-03-26", "2024-11-05"];
-const SERVER_INFO = { name: "aldar-robotics", title: "Aldar Robotics Deployments", version: "1.1.0" };
+const SERVER_INFO = { name: "aldar-robotics", title: "Aldar Robotics Deployments", version: "1.2.0" };
 
 // The two map layers on the site. Both files share the same structure.
 const LAYERS = [
@@ -15,12 +15,21 @@ const LAYERS = [
 const INSTRUCTIONS =
   "Live data on Aldar's robotics deployments across Abu Dhabi, in two layers: " +
   "operations (robots at residential and commercial assets) and construction (trials on project sites). " +
-  "Start with get_overview for totals and the data date. Use list_deployments (filter by status, layer, " +
+  "Start with get_overview for totals and the data date. The headline figure is robots (units); a deployment is one robot use case at one site, so it is a smaller number. Operations robots are split into a cleaning core and specialist robots. Use list_deployments (filter by status, layer, " +
   "district, asset, vendor, has_media) to see what is deployed and where, and get_deployment for full detail. " +
   "list_assets groups deployments by site with map coordinates. get_media returns site footage: " +
   "thumbnails as images plus links to the videos. get_market_pulse returns the weekly robotics market briefing.";
 
-const STATUS_LABELS = { deployed: "Launched", pilot: "Tested / testing in progress", planned: "Test pending" };
+// Same wording as the website. "awaiting_approval" = robots already on site but not yet
+// operating, pending approvals (rows flagged pending_approval in the data).
+const STATUS_LABELS = { deployed: "Live", awaiting_approval: "On site, awaiting approval", pilot: "Testing", planned: "Planned" };
+const STATUS_DEFINITIONS = {
+  deployed: "Live: robots operating on site.",
+  awaiting_approval: "On site, awaiting approval: robots are at the location but not yet operating, pending approvals.",
+  pilot: "Testing: trial under way (construction trials only at present).",
+  planned: "Planned: agreed or in discussion, not yet on site.",
+};
+const statusOf = (row) => (row.pending_approval ? "awaiting_approval" : row.status);
 const MAX_INLINE_THUMBNAILS = 8;
 
 const LAYER_PROP = { type: "string", enum: ["operations", "construction"], description: "operations = residential & commercial robots, construction = construction site trials. Omit for both." };
@@ -42,7 +51,7 @@ const TOOLS = [
     inputSchema: {
       type: "object",
       properties: {
-        status: { type: "string", enum: ["deployed", "pilot", "planned"], description: "deployed = launched, pilot = tested/testing, planned = test pending" },
+        status: { type: "string", enum: ["deployed", "awaiting_approval", "pilot", "planned"], description: "deployed = Live, awaiting_approval = on site awaiting approval, pilot = Testing, planned = Planned" },
         layer: LAYER_PROP,
         robot_type: { type: "string", description: "Robot type id or label, e.g. cleaning, facade, inspection, security, delivery, engagement" },
         district: { type: "string", description: "District id or name, e.g. yas, Saadiyat Island" },
@@ -195,8 +204,9 @@ function describeDeployment(row, idx, layer, origin) {
     vendor: row.vendor || null,
     model: row.model || null,
     units: row.units ?? null,
-    status: row.status,
-    status_label: STATUS_LABELS[row.status] || row.status,
+    status: statusOf(row),
+    status_label: STATUS_LABELS[statusOf(row)] || row.status,
+    robot_group: layer.id === "operations" ? (row.specialist ? "specialist" : "cleaning core") : null,
     tracker_status: row.tracker_status || null,
     stage: row.stage || null,
     asset_id: row.asset_id,
@@ -269,10 +279,14 @@ async function callTool(name, args, origin, protocolVersion) {
 
   if (name === "get_overview") {
     const meta = layers[0].data.meta || {};
+    // null (not 0) when no row in the set states a robot count, e.g. construction trials.
+    const units = (rows) => (rows.some((d) => d.units != null) ? rows.reduce((n, d) => n + (Number(d.units) || 0), 0) : null);
+    const unitsBy = (rows, key) => (units(rows) == null ? null : rows.reduce((o, d) => { if (d.units == null) return o; const k = d[key] || "other"; o[k] = (o[k] || 0) + (Number(d.units) || 0); return o; }, {}));
     const totalsFor = (rows) => ({
-      initiatives: rows.length,
-      robot_units_stated: rows.reduce((n, d) => n + (Number(d.units) || 0), 0),
-      assets_with_deployments: new Set(rows.map((d) => d.asset_id)).size,
+      robots: units(rows),
+      robots_by_status: unitsBy(rows, "status_label"),
+      deployments: rows.length,
+      sites: new Set(rows.map((d) => d.asset_id)).size,
       districts: new Set(rows.map((d) => d.district_id).filter(Boolean)).size,
       vendors: new Set(rows.map((d) => d.vendor).filter(Boolean)).size,
       deployments_with_media: rows.filter((d) => d.media_count).length,
@@ -281,14 +295,20 @@ async function callTool(name, args, origin, protocolVersion) {
     return {
       result: {
         ...asOf,
-        tagline: meta.tagline,
+        tagline: (meta.tagline || "").replace("{units}", String(units(all.filter((d) => d.layer === "operations")))),
+        headline: (() => {
+          const ops = all.filter((d) => d.layer === "operations");
+          const grp = (g) => { const r = ops.filter((d) => d.robot_group === g); return { robots: units(r), robots_by_status: unitsBy(r, "status_label"), deployments: r.length }; };
+          return { robots: units(ops), robots_by_status: unitsBy(ops, "status_label"), cleaning_core: grp("cleaning core"), specialist: grp("specialist"),
+            note: "Residential & commercial robots, as on the website. Construction trials are counted separately under by_layer.construction (they state no robot counts)." };
+        })(),
         totals: totalsFor(all),
         by_layer: Object.fromEntries(layers.map((l) => [l.id, { label: l.label, ...totalsFor(all.filter((d) => d.layer === l.id)) }])),
-        by_status: countBy(all, "status_label"),
+        deployments_by_status: countBy(all, "status_label"),
         by_robot_type: countBy(all, "robot_type_label"),
         by_district: countBy(all, "district"),
         by_vendor: countBy(all, "vendor"),
-        status_definitions: STATUS_LABELS,
+        status_definitions: STATUS_DEFINITIONS,
         robot_types: layers.flatMap((l) => (l.data.robot_types || []).map((t) => ({ id: t.id, label: t.label, layer: l.id }))),
         districts: [...new Map(layers.flatMap((l) => (l.data.districts || []).map((d) => [d.id, { id: d.id, name: d.name }]))).values()],
       },

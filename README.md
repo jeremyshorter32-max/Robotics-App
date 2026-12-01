@@ -122,7 +122,7 @@ The site has an MCP endpoint so AI agents can pull the latest deployment data:
 It reads the same `data/fleet-data.js`, `data/construction-data.js`, `data/intel-feed.json` and `assets/video/` files the site shows, so it is always as current as the live site. Tools:
 | Tool | What it returns |
 |---|---|
-| `get_overview` | Totals by layer (operations / construction), status, robot type, district and vendor, footage count, and the data date. |
+| `get_overview` | The headline robot count (as on the website), split into cleaning core and specialist and by status (Live / On site, awaiting approval); then totals by layer (operations / construction), deployments by status, robot type, district and vendor, footage count, and the data date. Statuses match the website: Live, On site awaiting approval, Testing, Planned. |
 | `list_deployments` | What's deployed and where: site, district, map coordinates, status, vendor and footage links. Filter by status, layer, robot type, district, asset, vendor, has_media or free text. |
 | `get_deployment` | Full detail for one tracker id (e.g. `07`, `CN06`), including its footage. |
 | `list_assets` | Sites with location and the deployments at each. |

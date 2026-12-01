@@ -1148,15 +1148,13 @@ html[data-rr-mode="construction"] .rr-poly{stroke:#8FD3A8 !important;fill:#5FB37
               </span>
             </div>
             <sc-for list="{{ typeRows }}" as="t" hint-placeholder-count="0">
-              <button sc-camel-on-click="{{ t.toggle }}" aria-pressed="{{ t.pressed }}" title="{{ t.tip }}" style="display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr) auto;gap:16px;align-items:center;padding:12px 8px;margin:0 -8px;border:0;border-top:1px solid rgba(var(--pInk,11,11,11),0.08);background:{{ t.bg }};text-align:left;cursor:pointer;font-family:Poppins,sans-serif" style-hover="background:var(--pF2F5FA,#F2F5FA)">
+              <button sc-camel-on-click="{{ t.toggle }}" aria-pressed="{{ t.pressed }}" title="{{ t.tip }}" style="display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:16px;align-items:center;padding:12px 8px;margin:0 -8px;border:0;border-top:1px solid rgba(var(--pInk,11,11,11),0.08);background:{{ t.bg }};text-align:left;cursor:pointer;font-family:Poppins,sans-serif" style-hover="background:var(--pF2F5FA,#F2F5FA)">
                 <span style="display:flex;align-items:center;gap:10px;min-width:0">
-                  <span style="flex:none;width:32px;height:32px;border:1px solid rgba(var(--pInk,11,11,11),0.12);display:flex;align-items:center;justify-content:center"><span aria-hidden="true" style="filter:var(--pImgF,none);display:block;width:19px;height:19px;;background-image:url('{{ t.icon }}');background-size:contain;background-position:center;background-repeat:no-repeat"></span></span>
+                                    <sc-if value="{{ t.hasImg }}" hint-placeholder-val="{{ false }}"><span style="flex:none;display:block;width:52px;height:52px;border-radius:12px;background:radial-gradient(circle at 50% 30%,#FFFFFF 0%,#E8EDF4 62%,#D3DAE5 100%);box-shadow:inset 0 0 0 1px rgba(18,16,42,0.06);background-image:url('{{ t.img }}'),radial-gradient(circle at 50% 30%,#FFFFFF 0%,#E8EDF4 62%,#D3DAE5 100%);background-size:88% 88%,100% 100%;background-position:center;background-repeat:no-repeat" aria-hidden="true"></span></sc-if><sc-if value="{{ t.noImg }}" hint-placeholder-val="{{ false }}"><span style="flex:none;width:52px;height:52px;border-radius:12px;border:1px solid rgba(var(--pInk,11,11,11),0.12);display:flex;align-items:center;justify-content:center"><span aria-hidden="true" style="filter:var(--pImgF,none);display:block;width:26px;height:26px;background-image:url('{{ t.icon }}');background-size:contain;background-position:center;background-repeat:no-repeat"></span></span></sc-if>
                   <span style="display:flex;flex-direction:column;gap:1px;min-width:0"><span style="font-size:13px;font-weight:500;color:var(--p12102A,#12102A)">{{ t.label }}</span><span style="font-size:10.5px;color:var(--p515150,#515150);line-height:1.35;text-wrap:pretty">{{ t.models }}</span></span>
                 </span>
-                <span style="display:flex;flex-wrap:wrap;gap:4px">
-                  <sc-for list="{{ t.nodes }}" as="n" hint-placeholder-count="0"><span aria-hidden="true" style="filter:var(--pImgF,none);display:block;width:13px;height:13px;;background-image:url('{{ n }}');background-size:contain;background-position:center;background-repeat:no-repeat"></span></sc-for>
-                </span>
-                <span style="display:flex;align-items:baseline;gap:10px;font-variant-numeric:tabular-nums"><span style="font-size:11px;color:var(--p515150,#515150)">{{ t.split }}</span><span style="font-size:22px;font-weight:300;color:var(--p12102A,#12102A);min-width:2ch;text-align:right">{{ t.total }}</span></span>
+                <span style="font-size:11px;color:var(--p515150,#515150);text-align:right;white-space:nowrap">{{ t.sitesTxt }}</span>
+                <span style="display:flex;align-items:baseline;gap:10px;font-variant-numeric:tabular-nums"><span style="font-size:26px;font-weight:300;color:var(--p12102A,#12102A);min-width:2ch;text-align:right">{{ t.total }}</span></span>
               </button>
             </sc-for>
           </section>
@@ -1215,23 +1213,23 @@ html[data-rr-mode="construction"] .rr-poly{stroke:#8FD3A8 !important;fill:#5FB37
 
         <sc-if value="{{ showL2 }}" hint-placeholder-val="{{ false }}">
           <section style="display:flex;flex-direction:column">
-            <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:12px">
-              <span style="font-size:10px;font-weight:500;letter-spacing:0.24em;text-transform:uppercase;color:var(--p12102A,#12102A)">Robots by deployment</span>
-              <span style="font-size:10px;color:var(--p515150,#515150)">{{ initCount }}</span>
-            </div>
-            <div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) 48px minmax(0,1fr) minmax(0,0.9fr);gap:8px;padding:8px 0;border-top:1px solid var(--p12102A,#12102A);border-bottom:1px solid rgba(var(--pInk,11,11,11),0.1);font-size:9px;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;color:var(--p515150,#515150)">
-              <span>Type</span><span>Vendor · Model</span><span style="text-align:right">Units</span><span>Status</span><span>Owner</span>
-            </div>
-            <sc-for list="{{ fleetRows }}" as="f" hint-placeholder-count="0">
-              <div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) 48px minmax(0,1fr) minmax(0,0.9fr);gap:8px;align-items:center;padding:11px 0;border-bottom:1px solid rgba(var(--pInk,11,11,11),0.08);font-size:12px;color:var(--p12102A,#12102A)">
-                <span style="display:flex;align-items:center;gap:7px;min-width:0"><span aria-hidden="true" style="filter:var(--pImgF,none);display:block;flex:none;width:16px;height:16px;;background-image:url('{{ f.icon }}');background-size:contain;background-position:center;background-repeat:no-repeat"></span>{{ f.type }}</span>
-                <span style="display:flex;flex-direction:column;gap:1px;min-width:0"><span style="font-weight:500">{{ f.vendor }}</span><span style="font-size:11px;color:var(--p515150,#515150)">{{ f.model }}</span></span>
-                <span style="display:flex;flex-direction:column;align-items:flex-end;gap:2px"><span style="font-size:16px;font-weight:300;font-variant-numeric:tabular-nums">{{ f.count }}</span><sc-if value="{{ f.cs }}" hint-placeholder-val="{{ false }}"><span style="font-size:7.5px;font-weight:600;letter-spacing:0.12em;padding:1px 3px;border:1px solid #E0703C;color:#B0501E">SAMPLE</span></sc-if></span>
-                <span style="display:flex;align-items:center;gap:6px;min-width:0"><span aria-hidden="true" style="filter:var(--pImgF,none);display:block;flex:none;width:10px;height:10px;;background-image:url('{{ f.sg }}');background-size:contain;background-position:center;background-repeat:no-repeat"></span>{{ f.tstatus }}</span>
-                <span style="color:var(--p515150,#515150)">{{ f.owner }}</span>
+            <div style="display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding-bottom:6px">
+                <span style="font-size:10px;font-weight:500;letter-spacing:0.24em;text-transform:uppercase;color:var(--p12102A,#12102A)">Robots on site</span>
+                <span style="font-size:10px;color:var(--p515150,#515150)">{{ robotCount }}</span>
               </div>
-            </sc-for>
-          </section>
+              <sc-for list="{{ fleetRows }}" as="f" hint-placeholder-count="0">
+                <div style="display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;padding:12px 0;border-top:1px solid rgba(var(--pInk,11,11,11),0.08);color:var(--p12102A,#12102A);min-width:0">
+                  <sc-if value="{{ f.hasImg }}" hint-placeholder-val="{{ false }}"><span style="flex:none;display:block;width:72px;height:72px;border-radius:14px;background:radial-gradient(circle at 50% 30%,#FFFFFF 0%,#E8EDF4 62%,#D3DAE5 100%);box-shadow:inset 0 0 0 1px rgba(18,16,42,0.06);background-image:url('{{ f.img }}'),radial-gradient(circle at 50% 30%,#FFFFFF 0%,#E8EDF4 62%,#D3DAE5 100%);background-size:88% 88%,100% 100%;background-position:center;background-repeat:no-repeat" aria-hidden="true"></span></sc-if><sc-if value="{{ f.noImg }}" hint-placeholder-val="{{ false }}"><span style="flex:none;width:72px;height:72px;border-radius:14px;border:1px solid rgba(var(--pInk,11,11,11),0.12);display:flex;align-items:center;justify-content:center"><span aria-hidden="true" style="filter:var(--pImgF,none);display:block;width:36px;height:36px;background-image:url('{{ f.icon }}');background-size:contain;background-position:center;background-repeat:no-repeat"></span></span></sc-if>
+                  <span style="display:flex;flex-direction:column;gap:3px;min-width:0">
+                    <span style="font-size:14px;font-weight:500;line-height:1.3">{{ f.name }}</span>
+                    <span style="font-size:11.5px;color:var(--p515150,#515150);line-height:1.35">{{ f.type }}<sc-if value="{{ f.hasNote }}" hint-placeholder-val="{{ false }}"> · {{ f.note }}</sc-if></span>
+                    <span style="display:flex;align-items:center;gap:6px;font-size:11.5px;line-height:1.35;padding-top:2px"><span aria-hidden="true" style="filter:var(--pImgF,none);display:block;flex:none;width:9px;height:9px;background-image:url('{{ f.sg }}');background-size:contain;background-position:center;background-repeat:no-repeat"></span><sc-if value="{{ f.pending }}" hint-placeholder-val="{{ false }}"><span style="color:#94681A;font-weight:500">{{ f.tstatus }}</span></sc-if><sc-if value="{{ f.live }}" hint-placeholder-val="{{ true }}"><span>{{ f.tstatus }}</span></sc-if></span>
+                  </span>
+                  <span style="font-size:28px;font-weight:300;line-height:1;letter-spacing:-0.02em;font-variant-numeric:tabular-nums;color:var(--p12102A,#12102A)">{{ f.count }}</span>
+                </div>
+              </sc-for>
+              <span style="font-size:10px;color:var(--p515150,#515150);padding-top:8px;border-top:1px solid rgba(var(--pInk,11,11,11),0.08)">Product images where supplied; other pictures are illustrations.</span>
+            </section>
           <section style="display:flex;flex-direction:column">
             <span style="font-size:10px;font-weight:500;letter-spacing:0.24em;text-transform:uppercase;color:var(--p12102A,#12102A);padding-bottom:12px">Deployments</span>
             <sc-for list="{{ inits }}" as="i" hint-placeholder-count="0">
@@ -1777,7 +1775,8 @@ class Component extends DCLogic {
       const models = vs.length ? vs.slice(0, cap).map((v) => v + (vm[v] > 1 ? " " + vm[v] : "")).join(" · ") + (vs.length > cap ? " · +" + (vs.length - cap) : "") : "No units in view";
       const modelTip = vs.map((v) => v + (mm[v].size ? ": " + Array.from(mm[v]).join(" / ") : "")).join("\n");
       const on = s.types.includes(t.id);
-      return { label: t.label, icon: this.iconU(t.id, t.ink), nodes, total: pad(b.total), split: NT ? b.deployed + " · " + b.planned : b.deployed + " · " + b.pilot + " · " + b.planned, models, toggle: () => this.toggleType(t.id), pressed: String(on), bg: on ? "var(--pF2F5FA,#F2F5FA)" : "transparent", tip: (on ? "Remove " + t.label + " filter" : "Filter map and panel to " + t.label) + (modelTip ? "\n\n" + modelTip : "") };
+      const tu = tf.some((f) => f.units != null) ? tf.reduce((n, f) => n + (Number(f.units) || 0), 0) : null, ti = typeImg(t.id);
+      return { label: t.label, icon: this.iconU(t.id, t.ink), img: ti || "", hasImg: !!ti, noImg: !ti, nodes, total: tu != null ? "×" + tu : pad(b.total), sitesTxt: (tu != null ? b.total + (b.total === 1 ? " site" : " sites") + " · " : "sites · ") + [[b.deployed, " live"], [NT ? 0 : b.pilot, " testing"], [b.planned, NT ? " awaiting" : " planned"]].filter((x) => x[0] > 0).map((x) => x[0] + x[1]).join(" · "), split: NT ? b.deployed + " · " + b.planned : b.deployed + " · " + b.pilot + " · " + b.planned, models, toggle: () => this.toggleType(t.id), pressed: String(on), bg: on ? "var(--pF2F5FA,#F2F5FA)" : "transparent", tip: (on ? "Remove " + t.label + " filter" : "Filter map and panel to " + t.label) + (modelTip ? "\n\n" + modelTip : "") };
     });
 
     const COLS = [["name", "District", "flex-start"], ["total", "Total", "flex-end"], ["deployed", "Live", "flex-end"], ["pilot", "Testing", "flex-end"], ["planned", "Planned", "flex-end"], ["dom", "Dominant", "flex-start"]].filter(noT);
@@ -1797,7 +1796,8 @@ class Component extends DCLogic {
       return { hasVid: VN(a.id) > 0, nVid: VN(a.id) + (VN(a.id) === 1 ? " video" : " videos"), name: a.name, type: a.asset_type, wave: nInit(a.id), ring: this.ringU(gg, 56, 23, 3), total: cnt(gg.total), status: st ? LBL[st] : "None in view", sg: st ? G[st] : "", hasSg: !!st, types: D.robot_types.filter((t) => gg.by[t.id].total).map((t) => ({ icon: this.iconU(t.id, t.ink), n: gg.by[t.id].total, label: t.label })), go: () => this.goAsset(a.id) };
     });
 
-    const fleetRows = lvl === 2 ? scope.map((f) => ({ icon: this.iconU(f.robot_type, T[f.robot_type].ink), type: T[f.robot_type].label, vendor: f.vendor, model: f.model, cs: false, count: f.units == null ? "—" : f.units, tstatus: f.pending_approval ? "On site" : LBL[f.status], sg: G[f.status], owner: f.owner || "—" })) : [];
+    const fleetRows = lvl === 2 ? scope.flatMap((f) => robotItems(f).map((it) => ({ icon: this.iconU(f.robot_type, T[f.robot_type].ink), img: it.img || "", hasImg: !!it.img, noImg: !it.img, name: it.name, type: T[f.robot_type].label, note: it.note, hasNote: !!it.note, count: it.n == null ? "" : "×" + it.n, tstatus: f.pending_approval ? "On site · awaiting approval" : LBL[f.status], pending: !!f.pending_approval, live: !f.pending_approval, sg: G[f.status] }))) : [];
+    const robotCount = fleetRows.length + (fleetRows.length === 1 ? " robot model" : " robot models");
     const splitLegend = [["deployed", "Live", "var(--p12102A,#12102A)"], ["pilot", "Testing", "var(--p3F6FAE,var(--accInk,#3F6FAE))"], ["planned", "Planned", "#B5C6DE"]].filter(noT).map((x) => ({ g: G[x[0]], l: x[1], n: cnt(g[x[0]]), pct: g.total ? Math.round((100 * g[x[0]]) / g.total) + "%" : "0%", w: (g.total ? (100 * g[x[0]] * e) / g.total : 0) + "%", bar: x[2] }));
     const inits = lvl === 2 ? scope.map((f) => { const fx = [["Tracker status", f.tracker_status], [(D.meta && D.meta.owner_label) || "Owner", f.owner], [(D.meta && D.meta.entity_label) || "Entity", f.entity], ["Units", f.units == null ? "" : String(f.units)], ["POC year", f.poc_year], ["POC cost", f.poc_cost], ["Funded by", f.funded_by], ["Innovation field", f.innovation_field]].filter((x) => x[1]).map((x) => ({ k: x[0], v: x[1] })); const fv = this.vidsOf([f]); return { hasVids: fv.length > 0, vidCount: fv.length + (fv.length === 1 ? " clip" : " clips"), vids: fv.map((v, k) => ({ poster: v.poster || "", title: v.title || "Clip " + (k + 1), dur: this.fmtDur(v.duration), label: "Play " + (v.title || "clip " + (k + 1)) + " (" + this.fmtDur(v.duration) + ")", play: () => this.openPlayer(fv, k) })), id: f.id, category: f.category, useCase: f.use_case, vm: [f.vendor, f.model].filter(Boolean).join(" · ") || "Vendor and model not yet recorded", icon: this.iconU(f.robot_type, T[f.robot_type].ink), tstatus: f.pending_approval ? "On site" : LBL[f.status], sg: G[f.status], pending: !!f.pending_approval, stage: f.stage, hasStage: !!f.stage, stageBg: f.stage === "Scaling" ? "var(--p12102A,#12102A)" : "var(--pEDEDEA,#EDEDEA)", stageFg: f.stage === "Scaling" ? "var(--pFFFFFF,#FFFFFF)" : "var(--p12102A,#12102A)", facts: fx, update: this.bullets(f.update), hasUpdate: !!(f.update || "").trim(), desc: f.description, hasDesc: !!f.description, next: f.next_steps, hasNext: !!f.next_steps, empty: !f.update && !f.description }; }) : [];
     const meta = lvl === 2 ? [{ k: "District", v: dist.name }, { k: "Asset type", v: ast.asset_type }, { k: "Deployments", v: nInit(ast.id) }] : [];
@@ -1879,7 +1879,7 @@ class Component extends DCLogic {
       toggleF: () => this.setState({ fOpen: !s.fOpen }), closeF: () => this.setState({ fOpen: false }),
       fShowN: (() => { const n = this.agg(rows).total; return n + (n === 1 ? " site" : " sites"); })(),
       modeOpts: (window.RR_MODES || []).map((x) => { const on = x.id === (s.mode || window.RR_MODE || "rc"); return { label: x.label, short: x.short, tip: "Show the " + x.label + " map", sel: String(on), go: () => this.setMode(x.id), bg: on ? "var(--acc,#769CD2)" : "transparent", fg: on ? "#12102A" : "rgba(255,255,255,0.85)", dot: on ? "#12102A" : (x.id === "construction" ? "#5FB37F" : "#769CD2") }; }),
-      heroUnit: "Robots", showTest: !NT, nStatCols: NT ? 3 : 4, remote, sumTag: SUM.tagline, sumPre: SUM.pre, sumNum: SUM.num, sumPost: SUM.post, sumHasNum: SUM.hasNum, sumItems, hero, glyph: G, isEmpty, showTypes: !isEmpty && lvl < 2, showL0: !isEmpty && lvl === 0, showL1: lvl === 1, showL2: !isEmpty && lvl === 2,
+      robotCount, heroUnit: "Robots", showTest: !NT, nStatCols: NT ? 3 : 4, remote, sumTag: SUM.tagline, sumPre: SUM.pre, sumNum: SUM.num, sumPost: SUM.post, sumHasNum: SUM.hasNum, sumItems, hero, glyph: G, isEmpty, showTypes: !isEmpty && lvl < 2, showL0: !isEmpty && lvl === 0, showL1: lvl === 1, showL2: !isEmpty && lvl === 2,
       typeRows, sortCols, league, assetRows, assetCount: distAssets.length + (distAssets.length === 1 ? " asset" : " assets"),
       fleetRows, splitLegend, ringBig: lvl === 2 ? this.ringU(g, 150, 66, 7) : "", inits, initCount: lvl === 2 ? nInit(ast.id) : "", heroSample: false, meta,
       scanLine: s.mapReady ? React.createElement("div", { key: "scan" + s.scanKey, style: { position: "absolute", left: 0, right: 0, top: 0, height: "1px", zIndex: 2, pointerEvents: "none", background: "linear-gradient(90deg,rgba(var(--accRGB,118,156,210),0),var(--acc3,#DCE7F6) 50%,rgba(var(--accRGB,118,156,210),0))", boxShadow: "0 0 18px 4px rgba(var(--accRGB,118,156,210),0.45)", animation: "rrScanY 1.4s cubic-bezier(.4,0,.2,1) forwards" } }) : null,
@@ -1925,6 +1925,29 @@ function ringSvg(g, S, R, dark, sw) {
     o += segs.length === 1 ? '<circle cx="' + c + '" cy="' + c + '" r="' + R + '" fill="none" stroke="' + ink + '" ' + st + "/>" : '<path d="' + arcPath(c, R, a0, a1) + '" fill="none" stroke="' + ink + '" ' + st + "/>";
   });
   return o + "</svg>";
+}
+// Robot pictures for the side panel (assets/img/robots). Illustrations, matched by model name,
+// falling back to one picture per robot type; null = no picture (the type icon is shown instead).
+const ROBOT_IMG = [[/cc1/i, "pudu-cc1"], [/mt1/i, "pudu-mt1"], [/bg1/i, "pudu-bg1"], [/sweeper/i, "sweeper"], [/bella/i, "bellabot"], [/kody/i, "kody"], [/neolix|delivery van/i, "neolix-van"], [/delivery bot/i, "delivery-bot"], [/quadruped|spot\b/i, "quadruped"], [/drone|matrice|m300/i, "drone"], [/crawler|endobot/i, "crawler"]];
+const TYPE_IMG = { cleaning: "cleaning", facade: "drone", security: "quadruped", delivery: "neolix-van", engagement: "kody" };
+// Product images supplied by the team (.webp); the rest are illustrations (.svg) until replaced.
+const ROBOT_PHOTO = { "pudu-cc1": 1, "pudu-mt1": 1, "pudu-bg1": 1 };
+const robotFile = (k) => "assets/img/robots/" + k + (ROBOT_PHOTO[k] ? ".webp" : ".svg") + "?v=2";
+function robotImg(text, type) { const m = ROBOT_IMG.find((x) => x[0].test(text || "")); const k = m ? m[1] : type === "cleaning" ? "cleaning" : null; return k ? robotFile(k) : null; }
+function typeImg(type) { return TYPE_IMG[type] ? robotFile(TYPE_IMG[type]) : null; }
+// One fleet row -> one or more picture rows. "2× CC1 Pro, 1× MT1 Max" becomes two rows; a model
+// mix still to be confirmed stays one row with a note.
+function robotItems(f) {
+  const vendor = (f.vendor || "").trim(), V = /^(tbc|)$/i.test(vendor) ? "" : vendor, model = String(f.model || "").trim();
+  const parts = [...model.matchAll(/(\d+)\s*×\s*([^,]+)/g)].map((m) => ({ n: +m[1], name: m[2].trim() }));
+  const tbc = /to be confirmed/i.test(model);
+  const named = (n) => (V && !n.toLowerCase().startsWith(V.toLowerCase().split(/[ +/]/)[0].toLowerCase()) ? V.replace(/\s*\+\s*other$/i, "") + " " : "") + n;
+  if (parts.length > 1 && !tbc) return parts.map((p) => ({ name: named(p.name), n: p.n, img: robotImg(p.name, f.robot_type), note: "" }));
+  let name = model.replace(/^\s*\d+\s*×\s*/, "").replace(/\s*\([^)]*\)\s*$/, "").trim() || "Robot";
+  if (/^cleaning robots?$/i.test(name)) name = "cleaning robots";
+  if (/^façade-cleaning crawlers?$/i.test(name)) name = "Façade-cleaning crawlers";
+  const nm = /^[a-z]/.test(name) ? (V ? V.replace(/\s*\+\s*other$/i, "") + " " : "") + name : named(name);
+  return [{ name: nm.charAt(0).toUpperCase() + nm.slice(1), n: f.units == null ? null : Number(f.units), img: robotImg(model + " " + f.use_case, f.robot_type), note: tbc ? (/vendor/i.test(model) ? "Vendor to be confirmed" : "Model mix to be confirmed") : "" }];
 }
 function glyphHtml(st) { return '<img alt="" src="data:image/svg+xml;utf8,' + encodeURIComponent(nodeSvg(st, "#DCE7F6")) + '" style="width:9px;height:9px;display:block">'; }
 function splitHtml(g) {

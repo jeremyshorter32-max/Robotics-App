@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240"><defs>
+<linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#D9DEE6"/></linearGradient>
+<linearGradient id="ws" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C4CAD4"/><stop offset=".45" stop-color="#F4F6F9"/><stop offset="1" stop-color="#B8BFCA"/></linearGradient>
+<linearGradient id="dk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A3F4A"/><stop offset="1" stop-color="#16181D"/></linearGradient>
+<linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2B3A55"/><stop offset=".5" stop-color="#0E1424"/><stop offset="1" stop-color="#22304A"/></linearGradient>
+<linearGradient id="yl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD25A"/><stop offset="1" stop-color="#E0A21A"/></linearGradient>
+<linearGradient id="or" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF9A4D"/><stop offset="1" stop-color="#D9631F"/></linearGradient>
+<linearGradient id="bl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7FB2F0"/><stop offset="1" stop-color="#3A72C4"/></linearGradient>
+<radialGradient id="sh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#000" stop-opacity=".35"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+<linearGradient id="hl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".7"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs><ellipse cx="122" cy="204" rx="74" ry="8" fill="url(#sh)"/>
+<g stroke-linecap="round">
+<path d="M70 132 L58 168 L66 200" stroke="#2A2E36" stroke-width="11" fill="none"/>
+<path d="M92 134 L104 168 L94 200" stroke="#3A3F4A" stroke-width="11" fill="none"/>
+<path d="M150 134 L140 168 L150 200" stroke="#3A3F4A" stroke-width="11" fill="none"/>
+<path d="M172 132 L186 168 L176 200" stroke="#2A2E36" stroke-width="11" fill="none"/>
+</g>
+<rect x="56" y="104" width="132" height="40" rx="14" fill="url(#ws)"/>
+<rect x="60" y="106" width="124" height="12" rx="6" fill="url(#hl)"/>
+<rect x="178" y="108" width="24" height="28" rx="8" fill="url(#dk)"/><circle cx="194" cy="118" r="4" fill="#7FE0FF"/>
+<rect x="104" y="88" width="34" height="18" rx="5" fill="url(#dk)"/><circle cx="121" cy="86" r="6" fill="#E0703C"/>
+<rect x="76" y="124" width="40" height="6" rx="3" fill="#E0703C"/></svg>

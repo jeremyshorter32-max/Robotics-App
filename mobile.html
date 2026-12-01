@@ -1993,7 +1993,7 @@ function ringSvg(g, S, R, dark, sw) {
 // Robot pictures for the side panel (assets/img/robots). Illustrations, matched by model name,
 // falling back to one picture per robot type; null = no picture (the type icon is shown instead).
 const ROBOT_IMG = [[/cc1/i, "pudu-cc1"], [/mt1/i, "pudu-mt1"], [/bg1/i, "pudu-bg1"], [/sweeper/i, "sweeper"], [/bella/i, "bellabot"], [/kody/i, "kody"], [/neolix|delivery van/i, "neolix-van"], [/delivery bot/i, "delivery-bot"], [/quadruped/i, "quadruped"], [/cleaning drone|drone façade/i, "drone"], [/crawler/i, "crawler"]];
-const TYPE_IMG = { cleaning: "cleaning", facade: "drone", security: "quadruped", delivery: "neolix-van", engagement: "bellabot" };
+const TYPE_IMG = { cleaning: "pudu-cc1", facade: "drone", security: "quadruped", delivery: "neolix-van", engagement: "kody" };
 // Product images supplied by the team (.webp); the rest are illustrations (.svg) until replaced.
 const ROBOT_PHOTO = { "pudu-cc1": 1, "pudu-mt1": 1, "pudu-bg1": 1, "delivery-bot": 1, quadruped: 1, drone: 1, kody: 1, "neolix-van": 1 };
 const robotFile = (k) => "assets/img/robots/" + k + (ROBOT_PHOTO[k] ? ".webp" : ".svg") + "?v=2";

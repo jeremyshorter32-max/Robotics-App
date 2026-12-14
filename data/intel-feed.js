@@ -53,9 +53,1220 @@ window.INTEL_FEED = {
     "ink": "#A04C74"
    }
   ],
-  "updated_at": "2026-12-07T21:43+04:00"
+  "updated_at": "2026-12-15T03:43+04:00"
  },
  "editions": [
+  {
+   "id": "2026-W51",
+   "label": "Week 51 · 15 Dec 2026",
+   "published_at": "2026-12-15T03:43+04:00",
+   "period": {
+    "from": "2026-12-08",
+    "to": "2026-12-15"
+   },
+   "stories_scanned": 980,
+   "distinct_events": 514,
+   "signals": {
+    "volume": {
+     "construction": 36,
+     "facade": 13,
+     "inspection": 113,
+     "cleaning": 15,
+     "security": 35,
+     "delivery": 78,
+     "humanoids": 93,
+     "physical_ai": 131
+    },
+    "deals": {
+     "construction": 2,
+     "facade": 0,
+     "inspection": 2,
+     "cleaning": 0,
+     "security": 1,
+     "delivery": 1,
+     "humanoids": 1,
+     "physical_ai": 23
+    }
+   },
+   "momentum": [
+    {
+     "category": "construction",
+     "volume": 36,
+     "deals": 2,
+     "avg_prev": 30.2,
+     "change_pct": 19
+    },
+    {
+     "category": "facade",
+     "volume": 13,
+     "deals": 0,
+     "avg_prev": 10.0,
+     "change_pct": 30
+    },
+    {
+     "category": "inspection",
+     "volume": 113,
+     "deals": 2,
+     "avg_prev": 90.8,
+     "change_pct": 24
+    },
+    {
+     "category": "cleaning",
+     "volume": 15,
+     "deals": 0,
+     "avg_prev": 14.0,
+     "change_pct": 7
+    },
+    {
+     "category": "security",
+     "volume": 35,
+     "deals": 1,
+     "avg_prev": 23.5,
+     "change_pct": 49
+    },
+    {
+     "category": "delivery",
+     "volume": 78,
+     "deals": 1,
+     "avg_prev": 45.8,
+     "change_pct": 70
+    },
+    {
+     "category": "humanoids",
+     "volume": 93,
+     "deals": 1,
+     "avg_prev": 87.5,
+     "change_pct": 6
+    },
+    {
+     "category": "physical_ai",
+     "volume": 131,
+     "deals": 23,
+     "avg_prev": 101.5,
+     "change_pct": 29
+    }
+   ],
+   "generated_by": "claude",
+   "headline": "Aldar plans 330 robots across its estate as robot-ready precincts spread",
+   "takeaways": [
+    "Robot-ready places moved from plans to projects: Singapore's Punggol precinct will host over 50 robots, GS E&C and Hanjin target apartment doorsteps, and Dubai Internet City prepares for pavement robots, extending the building-readiness theme from W48–W50.",
+    "Physical AI funding rebounded to 23 deals from 14 last week, with consolidation emerging as AMD bought Robotec.ai and Black Forest Labs bought mimic, alongside Overland AI's $360M and Auterion's $150M.",
+    "GCC autonomy news was unusually dense: Aldar announced 330 robots, Abu Dhabi passed 400 autonomous vehicles and is testing drone parking enforcement, and police robots featured at GITEX. Delivery news ran 70% above average."
+   ],
+   "trend_watch": [
+    {
+     "trend": "Buildings and communities made ready for robot delivery",
+     "status": "rising",
+     "evidence": "Punggol robot precinct (50+ robots), GS E&C–Hanjin apartment delivery, Amazon's stair-climbing quadruped trial and Dubai Internet City pavement robots."
+    },
+    {
+     "trend": "Autonomous delivery scaling under new local rules",
+     "status": "rising",
+     "evidence": "Delivery stories up 70% vs average; 400+ AVs on Abu Dhabi roads, Tesla Cybercab's 300-car Miami launch and T-Mobile's Serve Robotics deal."
+    },
+    {
+     "trend": "Physical AI foundation-model funding boom",
+     "status": "rising",
+     "evidence": "23 physical AI funding deals vs 14 last week; AMD–Robotec.ai and Black Forest Labs–mimic acquisitions; LatentWorlds $31M seed."
+    },
+    {
+     "trend": "US–China restrictions on robot and drone hardware",
+     "status": "steady",
+     "evidence": "Bloomberg reports robots are now a casualty of the US-China AI fight; no new curbs this week, after six weeks of tightening."
+    },
+    {
+     "trend": "Rules on humanoid behaviour and ethics",
+     "status": "new",
+     "evidence": "Beijing is moving to bar humanoid robots from emotional manipulation and is drafting mandatory ethics rules, which will shape guest-facing robot design."
+    }
+   ],
+   "posts": [
+    {
+     "id": "abudhabialdartodeploy330robotsacrosshome",
+     "category": "cleaning",
+     "type": "deployment",
+     "region": "GCC",
+     "company": "Aldar Properties",
+     "amount_usd_m": null,
+     "headline": "Aldar to deploy 330 robots across homes, malls, schools and offices",
+     "summary": "Gulf News reports Aldar will deploy 330 robots across its Abu Dhabi homes, malls, schools and offices.",
+     "why_it_matters": "A public 330-unit commitment raises expectations on uptime, vendor performance and resident experience across every Aldar asset class.",
+     "source": "Gulf News",
+     "url": "https://gulfnews.com/business/abu-dhabi-aldar-to-deploy-330-robots-across-homes-malls-schools-and-offices-1.500776715",
+     "published": "2026-12-09",
+     "coverage": 2,
+     "also_covered_by": [
+      "megaproject.com"
+     ],
+     "portfolio": [],
+     "portfolio_note": "",
+     "image": "https://media.assettype.com/gulfnews%2F2026-12-09%2F2t8s9dd8%2FAutonomous-Robots-4.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100"
+    },
+    {
+     "id": "sharjahpoliceunveilsunderwaterrobotandai",
+     "category": "security",
+     "type": "product",
+     "region": "GCC",
+     "company": "Sharjah Police",
+     "amount_usd_m": null,
+     "headline": "Sharjah Police unveils underwater robot and AI tools at GITEX",
+     "summary": "Sharjah Police showed an underwater robot and AI tools at GITEX, a story carried by 23 outlets.",
+     "why_it_matters": "Gulf police adopting robots signals regulator comfort, which helps private security-robot patrols in communities win approvals.",
+     "source": "Gulf News",
+     "url": "https://gulfnews.com/uae/sharjah/sharjah-police-unveils-underwater-robot-and-ai-tools-at-gitex-2026-1.500777437",
+     "published": "2026-12-08",
+     "coverage": 23,
+     "also_covered_by": [
+      "Zawya",
+      "Intelligent CIO",
+      "TMCnet"
+     ],
+     "portfolio": [],
+     "portfolio_note": "",
+     "image": "https://media.assettype.com/gulfnews%2F2026-12-09%2Fioqu1aru%2F%D8%AC%D9%8A%D8%AA%D9%8A%D9%83%D8%B32026.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100"
+    },
+    {
+     "id": "dubaipolicedisplayaipoweredk9systemrobot",
+     "category": "security",
+     "type": "trend",
+     "region": "GCC",
+     "company": "Dubai Police",
+     "amount_usd_m": null,
+     "headline": "Dubai Police display AI K9 system, robotic patrols and self-driving security boat",
+     "summary": "Dubai Police showcased an AI-powered K9 system, robotic patrols and an autonomous security boat.",
+     "why_it_matters": "Public-sector patrol robots set expectations and integration standards that private community security robots may need to meet.",
+     "source": "Khaleej Times",
+     "url": "https://www.khaleejtimes.com/uae/dubai-police-display-ai-powered-k9-system-robotic-patrols-self-driving-security-boat",
+     "published": "2026-12-10",
+     "coverage": 1,
+     "also_covered_by": [],
+     "portfolio": [],
+     "portfolio_note": "",
+     "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-12-10/pfhqkos2/IMG0414.jpeg?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=0,0,1410,940"
+    },
+    {
+     "id": "micropolisroboticsplanstoshowitsm15patro",
+     "category": "security",
+     "type": "product",
+     "region": "GCC",
+     "company": "Micropolis Robotics",
+     "amount_usd_m": null,
+     "headline": "Micropolis Robotics to show M1.5 patrol robot at GITEX",
+     "summary": "UAE-based Micropolis Robotics plans to show its M1.5 patrol robot at GITEX.",
+     "why_it_matters": "A local patrol-robot maker gives Gulf operators an alternative supplier option as trade restrictions affect Chinese hardware.",
+     "source": "Tbreak UAE",
+     "url": "https://tbreak.com/micropolis-robotics-gitex-2026-patrol-robots/",
+     "published": "2026-12-08",
+     "coverage": 5,
+     "also_covered_by": [
+      "Utilities Middle East",
+      "Absolute Geeks",
+      "JournalArta"
+     ],
+     "portfolio": [],
+     "portfolio_note": "",
+     "image": "https://i0.wp.com/tbreak.com/wp-content/uploads/2026/12/micropolis-robotics-gitex-2026-patrol-robots.jpg?fit=1200%2C675&ssl=1"
+    },
+    {
+     "id": "abudhabiexploresuseofaipowereddronestode",
+     "category": "inspection",
+     "type": "trend",
+     "region": "GCC",
+     "company": "Abu Dhabi authorities",
+     "amount_usd_m": null,
+     "headline": "Abu Dhabi explores AI-powered drones to detect parking violations",
+     "summary": "Abu Dhabi is exploring AI drones to detect parking violations, and separately plans self-driving patrols to protect accessible parking bays.",
+     "why_it_matters": "Automated enforcement could reach community and mall car parks, which affects signage, data-sharing and how operators manage their parking.",
+     "source": "Gulf News",
+     "url": "https://gulfnews.com/uae/transport/abu-dhabi-explores-use-of-ai-powered-drones-to-detect-parking-violations-1.500781390",
+     "published": "2026-12-08",
+     "coverage": 6,
+     "also_covered_by": [
+      "Yahoo Finance",
+      "Chosunbiz",
+      "The Independent"
+     ],
+     "portfolio": [],
+     "portfolio_note": "",
+     "image": "https://media.assettype.com/gulfnews%2F2025-11-07%2Fim7jpwz2%2F1_16a08307e6f_1061619_1918113312_16a08307e6f_large.jpg?rect=0%2C16%2C435%2C228&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100"
+    },
+    {
+     "id": "over400autonomousvehiclesnowonabudhabiro",
+     "category": "delivery",
+     "type": "trend",
+     "region": "GCC",
+     "company": "Abu Dhabi transport authorities",
+     "amount_usd_m": null,
+     "headline": "Over 400 autonomous vehicles now on Abu Dhabi roads",
+     "summary": "Gulf News reports more than 400 autonomous vehicles now operate on Abu Dhabi roads.",
+     "why_it_matters": "With AV fleets growing, community master plans need pick-up zones, kerb rules and delivery-van access designed in.",
+     "source": "Gulf News",
+     "url": "https://gulfnews.com/uae/abu-dhabi/over-400-autonomous-vehicles-now-on-abu-dhabi-roads-1.500777655",
+     "published": "2026-12-09",
+     "coverage": 1,
+     "also_covered_by": [],
+     "portfolio": [],
+     "portfolio_note": "",
+     "image": "https://media.assettype.com/gulfnews%2F2026-12-09%2Fj8h39aqk%2F35.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100"
+    },
+    {
+     "id": "abudhabicommencestrialsoffirstselfdrivin",
+     "category": "delivery",
+     "type": "deployment",
+     "region": "GCC",
+     "company": "Abu Dhabi",
+     "amount_usd_m": null,
+     "headline": "Abu Dhabi begins trials of first self-driving luxury limousine",
+     "summary": "Abu Dhabi has started trials of its first self-driving luxury limousine.",
+     "why_it_matters": "Premium autonomous rides suit hotel, mall and luxury residential arrivals, so drop-off areas must be designed with them in mind.",
+     "source": "Gulf Business",
+     "url": "https://gulfbusiness.com/2026/transport/abu-dhabi-commences-trials-of-first-self-driving-luxe-limo/",
+     "published": "2026-12-10",
+     "coverage": 2,
+     "also_covered_by": [
+      "ARN News Centre"
+     ],
+     "portfolio": [],
+     "portfolio_note": ""
+    },
+    {
+     "id": "lunchwithoutariderdubaiinternetcityprepa",
+     "category": "delivery",
+     "type": "trend",
+     "region": "GCC",
+     "company": "Dubai Internet City",
+     "amount_usd_m": null,
+     "headline": "Dubai Internet City prepares pavements for delivery robots",
+     "summary": "Dubai Internet City is preparing to share its pavements with food-delivery robots.",
+     "why_it_matters": "A UAE business district designing for sidewalk robots is a template for Aldar's office and community public realm.",
+     "source": "Gulf News",
+     "url": "https://gulfnews.com/business/company-releases/lunch-without-a-rider-dubai-internet-city-prepares-to-share-its-pavements-with-delivery-robots-1.500778653",
+     "published": "2026-12-10",
+     "coverage": 2,
+     "also_covered_by": [
+      "Emirates 24|7"
+     ],
+     "portfolio": [],
+     "portfolio_note": "",
+     "image": "https://media.assettype.com/gulfnews%2F2026-12-10%2Fqhc8y4b9%2FWhatsApp-Image-2026-12-10-at-16.45.50.jpeg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100"
+    },
+    {
+     "id": "abudhabilistsgulfsfirsthumanoidroboticse",
+     "category": "humanoids",
+     "type": "trend",
+     "region": "GCC",
+     "company": "ADX",
+     "amount_usd_m": null,
+     "headline": "Abu Dhabi lists Gulf's first humanoid robotics ETF on ADX",
+     "summary": "The Abu Dhabi Securities Exchange has listed the Gulf's first humanoid robotics exchange-traded fund.",
+     "why_it_matters": "Local capital-market interest supports Abu Dhabi's robotics-hub narrative, which Aldar's deployments can use in positioning.",
+     "source": "Gulf News",
+     "url": "https://gulfnews.com/uae/abu-dhabi/abu-dhabi-lists-gulfs-first-humanoid-robotics-etf-on-adx-1.500775868",
+     "published": "2026-12-08",
+     "coverage": 8,
+     "also_covered_by": [
+      "Unite.AI",
+      "TradingView",
+      "Nasdaq"
+     ],
+     "portfolio": [],
+     "portfolio_note": "",
+     "image": "https://media.assettype.com/gulfnews%2F2026-12-08%2Fq4zma4yj%2FIMG_8816.jpeg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100"
+    },
+    {
+     "id": "riyadhsaysdronessavedfivehoursonsuspensi",
+     "category": "inspection",
+     "type": "trend",
+     "region": "GCC",
+     "company": "Riyadh authorities",
+     "amount_usd_m": null,
+     "headline": "Riyadh says drones saved five hours on suspension bridge maintenance",
+     "summary": "Riyadh reports that drone inspections cut five hours from suspension bridge maintenance work.",
+     "why_it_matters": "Measured time savings help build the business case for drone inspection of towers, façades and large structures.",
+     "source": "https://houseofsaud.com/",
+     "url": "https://houseofsaud.com/riyadh-suspension-bridge-drone-inspection-five-hours/",
+     "published": "2026-12-14",
+     "coverage": 2,
+     "also_covered_by": [
+      "IndexBox"
+     ],
+     "portfolio": [],
+     "portfolio_note": "",
+     "image": "https://houseofsaud.com/wp-content/uploads/2026/12/riyadh-suspension-bridge-drone-inspection-five-hours-editorial.webp"
+    },
+    {
+     "id": "siemensshowcasesthefutureofautonomousbui",
+     "category": "inspection",
+     "type": "trend",
+     "region": "GCC",
+     "company": "Siemens",
+     "amount_usd_m": null,
+     "headline": "Siemens showcases autonomous buildings at Dubai Exhibition Centre",
+     "summary": "Siemens presented its vision of autonomous buildings at Dubai Exhibition Centre.",
+     "why_it_matters": "Building systems that coordinate with robots can lower integration costs for lifts, doors and access control in new developments.",
+     "source": "Zawya",
+     "url": "https://www.zawya.com/en/press-release/events-conferences/siemens-showcases-the-future-of-autonomous-buildings-at-dubai-exhibition-centre-2908511",
+     "published": "2026-12-10",
+     "coverage": 1,
+     "also_covered_by": [],
+     "portfolio": [],
+     "portfolio_note": "",
+     "image": "https://media.zawya.com/prod/images/gm_preview/b2709b6ca687-hakan-ozdemir.jpg"
+    },
+    {
+     "id": "accionaexpandsroboticdisinfectiontocriti",
+     "category": "cleaning",
+     "type": "deployment",
+     "region": "GCC",
+     "company": "ACCIONA",
+     "amount_usd_m": null,
+     "headline": "ACCIONA expands robotic disinfection to critical hospital areas in Qatar",
+     "summary": "ACCIONA has extended robotic disinfection to critical areas of hospitals in Qatar.",
+     "why_it_matters": "Facility-services firms scaling cleaning robots in the Gulf shows the model works in demanding, high-standard environments.",
+     "source": "Zawya",
+     "url": "https://www.zawya.com/en/press-release/companies-news/acciona-expands-robotic-disinfection-to-critical-hospital-areas-in-qatar-2858733",
+     "published": "2026-12-08",
+     "coverage": 1,
+     "also_covered_by": [],
+     "portfolio": [],
+     "portfolio_note": "",
+     "image": "https://media.zawya.com/prod/images/gm_preview/27ea2be110bd-acciona-desinfection-robot-afs.png"
+    },
+    {
+     "id": "over50robotstopatrolcleanandguideinpungg",
+     "category": "security",
+     "type": "deployment",
+     "region": "Asia-Pacific",
+     "company": "Singapore government",
+     "amount_usd_m": null,
+     "headline": "Singapore's Punggol Robot Precinct to host over 50 robots from early 2027",
+     "summary": "Over 50 robots will patrol, clean and guide in Punggol Digital District and nearby public housing estates, Singapore's first robot precinct.",
+     "why_it_matters": "A precinct-wide, multi-robot model is a close benchmark for Aldar's mixed-use communities.",
+     "source": "The Straits Times",
+     "url": "https://www.straitstimes.com/tech/over-50-robots-to-patrol-clean-and-guide-in-punggols-new-robot-precinct-from-early-2027?ref=latest-headlines",
+     "published": "2026-12-11",
+     "coverage": 7,
+     "also_covered_by": [
+      "Newswav",
+      "Goody Feed",
+      "DANAMIC"
+     ],
+     "portfolio": [],
+     "portfolio_note": "",
+     "image": "https://cassette.sphdigital.com.sg/image/straitstimes/bc0b9dc98441acfc24ec0ff03dcde60320dd4ced50296de5c815bb88cf035df2?t=og"
+    },
+    {
+     "id": "gsengineeringconstructionpartnerswithhan",
+     "category": "delivery",
+     "type": "deployment",
+     "region": "Asia-Pacific",
+     "company": "GS Engineering & Construction / Hanjin",
+     "amount_usd_m": null,
+     "headline": "GS E&C and Hanjin partner on robot parcel delivery to apartment doors",
+     "summary": "Korean developer GS E&C and logistics firm Hanjin will bring robot parcel delivery to residents' front doors.",
+     "why_it_matters": "A developer-logistics partnership shows how residential towers can design lifts and lobbies for doorstep robot delivery.",
+     "source": "조선일보",
+     "url": "https://www.chosun.com/english/industry-en/2026/12/14/VH7QJQZ6DRA5BJCXLMJPZAX7S4/",
+     "published": "2026-12-13",
+     "coverage": 7,
+     "also_covered_by": [
+      "The Korea Herald",
+      "Chosunbiz",
+      "finance.biggo.com"
+     ],
+     "portfolio": [],
+     "portfolio_note": "",
+     "image": "https://www.chosun.com/resizer/v2/NEVOWIWWTVHL3B3D7BW7GSTOTM.png?auth=5a36900577dd7d61ed1e2b57fab1a0b6754dfd1d3dc03c4b10c7c82b2fa8e9a6&width=1200&height=630&smart=true"
+    },
+    {
+     "id": "amazontestingfourleggeddeliveryrobotsina",
+     "category": "delivery",
+     "type": "deployment",
+     "region": "North America",
+     "company": "Amazon",
+     "amount_usd_m": null,
+     "headline": "Amazon tests stair-climbing four-legged delivery robots in Austin",
+     "summary": "Amazon is testing quadruped delivery robots in Austin that can climb stairs, reviving its robot delivery ambitions.",
+     "why_it_matters": "Legged robots can handle steps that wheeled bots cannot, widening which community layouts can get last-metre delivery.",
+     "source": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
+     "published": "2026-12-08",
+     "coverage": 19,
+     "also_covered_by": [
+      "GeekWire",
+      "NBC News",
+      "FOX 7 Austin"
+     ],
+     "portfolio": [],
+     "portfolio_note": "",
+     "image": "https://image.cnbcfm.com/api/v1/image/108566415-1796740725739-Amazon_RIVR_robot.jpg?v=1796740754&w=1920&h=1080"
+    },
+    {
+     "id": "tmobilestrikesmultiyeardealtopowerserver",
+     "category": "delivery",
+     "type": "deployment",
+     "region": "North America",
+     "company": "Serve Robotics / T-Mobile",
+     "amount_usd_m": null,
+     "headline": "T-Mobile signs multi-year connectivity deal with Serve Robotics",
+     "summary": "T-Mobile struck a multi-year deal to provide connectivity for Serve Robotics' sidewalk delivery fleet.",
+     "why_it_matters": "Reliable cellular coverage is a precondition for delivery robots, so community network planning needs to account for it.",
+     "source": "Fierce Network",
+     "url": "https://www.fierce-network.com/wireless/t-mobile-powers-serves-sidewalk-delivery-robots",
+     "published": "2026-12-11",
+     "coverage": 9,
+     "also_covered_by": [
+      "TradingView",
+      "marketscreener.com",
+      "Quiver Quantitative"
+     ],
+     "portfolio": [],
+     "portfolio_note": ""
+    },
+    {
+     "id": "teslatslalaunchescybercabrobotaxiinmiami",
+     "category": "delivery",
+     "type": "deployment",
+     "region": "North America",
+     "company": "Tesla",
+     "amount_usd_m": null,
+     "headline": "Tesla launches Cybercab robotaxi in Miami with 300 cars and $5 flat fare",
+     "summary": "Tesla launched its Cybercab robotaxi service in Miami with a 300-car fleet and a $5 flat fare.",
+     "why_it_matters": "Cheap robotaxis could reduce parking demand, which affects car-park sizing and drop-off design in future projects.",
+     "source": "Tesla Oracle",
+     "url": "https://www.teslaoracle.com/2026/12/13/tesla-tsla-launches-cybercab-robotaxi-in-miami-with-a-5-flat-fare-and-a-300-car-fleet/",
+     "published": "2026-12-08",
+     "coverage": 5,
+     "also_covered_by": [
+      "Yahoo Finance",
+      "Crypto Briefing",
+      "Drive Tesla Canada"
+     ],
+     "portfolio": [],
+     "portfolio_note": "",
+     "image": "https://www.teslaoracle.com/wp-content/uploads/2026/12/Tesla-Cybercab-Launched-Miami-FL.jpg"
+    },
+    {
+     "id": "armyawards606mautonomoustransportvehicle",
+     "category": "delivery",
+     "type": "deployment",
+     "region": "North America",
+     "company": "Carnegie Robotics",
+     "amount_usd_m": 606,
+     "headline": "US Army awards $606M autonomous transport vehicle contract to Carnegie Robotics",
+     "summary": "The US Army awarded Carnegie Robotics a $606M contract for autonomous transport vehicles.",
+     "why_it_matters": "Large defence contracts mature autonomy stacks that later reach site logistics and material-hauling robots.",
+     "source": "Clearance Jobs",
+     "url": "https://news.clearancejobs.com/2026/12/10/army-awards-606m-autonomous-transport-vehicle-contract-to-carnegie-robotics/",
+     "published": "2026-12-10",
+     "coverage": 7,
+     "also_covered_by": [
+      "Military Aerospace",
+      "Breaking Defense",
+      "Pulse 2.0"
+     ],
+     "portfolio": [],
+     "portfolio_note": "",
+     "image": "https://news.clearancejobs.com/wp-content/uploads/2026/12/autonomous-army-vehicle.jpg"
+    },
+    {
+     "id": "calgarybasedpromiseroboticsraises40milli",
+     "category": "construction",
+     "type": "investment",
+     "region": "North America",
+     "company": "Promise Robotics",
+     "amount_usd_m": 40,
+     "headline": "Promise Robotics raises $40M to automate home building",
+     "summary": "Calgary-based Promise Robotics raised $40 million to automate home construction with robotic prefabrication.",
+     "why_it_matters": "Robotic off-site home building could cut construction time and labour exposure for large residential programmes.",
+     "source": "BNN Bloomberg",
+     "url": "https://www.bnnbloomberg.ca/video/shows/the-street/2026/12/11/calgary-based-promise-robotics-raises-40-million-to-automate-home-building/",
+     "published": "2026-12-11",
+     "coverage": 1,
+     "also_covered_by": [],
+     "portfolio": [],
+     "portfolio_note": "",
+     "image": "https://www.bnnbloomberg.ca/resizer/v2/https%3A%2F%2Fd3g70guqh4mw9g.cloudfront.net%2F12-11-2026%2Ft_07e9dde8b0004f51a32764efe895fa22_name_1920_robotics.jpg?smart=true&auth=3e821d163979fb650158b4d41727e47a43a31884dc061dc00efa65a2cafee3f9&width=1200&height=630"
+    },
+    {
+     "id": "amdacquiresrobotecaitoadvancephysicalaia",
+     "category": "physical_ai",
+     "type": "investment",
+     "region": "Global",
+     "company": "AMD / Robotec.ai",
+     "amount_usd_m": null,
+     "headline": "AMD acquires Robotec.ai for physical AI and robotics simulation",
+     "summary": "AMD bought Robotec.ai to strengthen its physical AI and robotics simulation offering.",
+     "why_it_matters": "Better simulation lets vendors test robots in digital twins of malls and sites before deployment, lowering pilot risk.",
+     "source": "AMD",
+     "url": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/",
+     "published": "2026-12-08",
+     "coverage": 11,
+     "also_covered_by": [
+      "Yahoo Finance",
+      "TechRepublic",
+      "TradingView"
+     ],
+     "portfolio": [],
+     "portfolio_note": "",
+     "image": "https://newsroom.amd.com/images/2026/12/eae325a0-7c6e-4501-b51f-2e038d80bd0d.jpg"
+    },
+    {
+     "id": "blackforestlabsacquiresmimicrobotics",
+     "category": "physical_ai",
+     "type": "investment",
+     "region": "Europe",
+     "company": "Black Forest Labs / mimic robotics",
+     "amount_usd_m": null,
+     "headline": "Black Forest Labs acquires mimic robotics",
+     "summary": "Generative AI firm Black Forest Labs acquired robotic-hand startup mimic robotics, a deal covered by 17 outlets.",
+     "why_it_matters": "AI model makers buying robot companies points to faster capability gains in dexterous service robots.",
+     "source": "The Robot Report",
+     "url": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/",
+     "published": "2026-12-10",
+     "coverage": 17,
+     "also_covered_by": [
+      "SiliconANGLE",
+      "Sifted",
+      "www.trendingtopics.eu"
+     ],
+     "portfolio": [],
+     "portfolio_note": "",
+     "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/blackforestlabsmimic-featured.jpg"
+    },
+    {
+     "id": "physicalaineedsitsowndatabrickssaysvcbeh",
+     "category": "physical_ai",
+     "type": "investment",
+     "region": "Global",
+     "company": "LatentWorlds",
+     "amount_usd_m": 31,
+     "headline": "LatentWorlds raises $31M seed for physical AI data infrastructure",
+     "summary": "LatentWorlds raised a $31 million seed round, with its backer arguing physical AI needs its own Databricks-style data platform.",
+     "why_it_matters": "Operational data from Aldar's fleets is becoming valuable, so data ownership terms in vendor contracts matter.",
+     "source": "Forbes",
+     "url": "https://www.forbes.com/sites/johnkoetsier/2026/12/09/physical-ai-needs-its-own-databricks-says-vc-behind-31-million-latentworlds-seed/",
+     "published": "2026-12-09",
+     "coverage": 10,
+     "also_covered_by": [
+      "Wowtale",
+      "Startupticker.ch",
+      "EU-Startups"
+     ],
+     "portfolio": [],
+     "portfolio_note": ""
+    },
+    {
+     "id": "overlandairaises360mtohit15bvaluationasi",
+     "category": "physical_ai",
+     "type": "investment",
+     "region": "North America",
+     "company": "Overland AI",
+     "amount_usd_m": 360,
+     "headline": "Overland AI raises $360M at $1.5B valuation for autonomous vehicles",
+     "summary": "Overland AI raised $360 million at a $1.5 billion valuation and plans a new factory for autonomous military vehicles.",
+     "why_it_matters": "Heavy investment in off-road autonomy feeds technology that later reaches construction-site vehicles.",
+     "source": "GeekWire",
+     "url": "https://www.geekwire.com/2026/overland-ai-raises-360m-to-hit-1-5b-valuation-as-it-plans-new-factory-for-autonomous-military-vehicles/",
+     "published": "2026-12-08",
+     "coverage": 4,
+     "also_covered_by": [
+      "MLQ.ai",
+      "Wowtale",
+      "quasa.io"
+     ],
+     "portfolio": [],
+     "portfolio_note": "",
+     "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/overlandAI.jpeg"
+    },
+    {
+     "id": "auterionraises150millionata175billionval",
+     "category": "inspection",
+     "type": "investment",
+     "region": "Global",
+     "company": "Auterion",
+     "amount_usd_m": 150,
+     "headline": "Auterion raises $150M at $1.75B valuation for drone software",
+     "summary": "Drone software firm Auterion raised $150 million at a $1.75 billion valuation.",
+     "why_it_matters": "Hardware-agnostic drone software lowers lock-in to any single drone maker, which is useful as Chinese drone curbs persist.",
+     "source": "MLQ.ai",
+     "url": "https://mlq.ai/news/auterion-raises-150-million-at-a-175-billion-value-for-drone-software/",
+     "published": "2026-12-10",
+     "coverage": 3,
+     "also_covered_by": [
+      "DroneDJ",
+      "DroneXL"
+     ],
+     "portfolio": [],
+     "portfolio_note": "",
+     "image": "https://mlq.ai/media/news_images/auterion-raises-150-million-at-a-175-billion-value-for-drone-software.jpg"
+    },
+    {
+     "id": "usairforcetapsdigithumanoidrobotin2mdeal",
+     "category": "inspection",
+     "type": "deployment",
+     "region": "North America",
+     "company": "Agility Robotics",
+     "amount_usd_m": 2,
+     "headline": "US Air Force taps Digit humanoid in $2M deal to cut aircraft inspection time",
+     "summary": "The US Air Force signed a $2 million deal to use Agility's Digit humanoid to speed up aircraft inspections.",
+     "why_it_matters": "Humanoids doing paid inspection work suggest future use in plant rooms and building-services checks.",
+     "source": "Military.com",
+     "url": "https://www.military.com/us-air-force-taps-digit-humanoid-robot-2m-deal-cut-aircraft-inspection-time",
+     "published": "2026-12-11",
+     "coverage": 2,
+     "also_covered_by": [
+      "X"
+     ],
+     "portfolio": [],
+     "portfolio_note": "",
+     "image": "https://static0.mltimages.com/wordpress/wp-content/uploads/2026/12/image-3.png?w=1200&h=675&fit=crop"
+    },
+    {
+     "id": "krcherlaunchesautonomousvacuumcleanercon",
+     "category": "cleaning",
+     "type": "product",
+     "region": "Global",
+     "company": "Kärcher / Brain Corp",
+     "amount_usd_m": null,
+     "headline": "Kärcher launches autonomous vacuum cleaner powered by Brain Corp",
+     "summary": "Kärcher launched an autonomous commercial vacuum that uses Brain Corp's navigation software.",
+     "why_it_matters": "A major cleaning brand entering autonomy adds competition and pricing pressure in floor-cleaning robot contracts.",
+     "source": "The Robot Report",
+     "url": "https://www.therobotreport.com/karcher-launches-autonomous-vacuum-cleaner-controlled-by-brain-corp/",
+     "published": "2026-12-14",
+     "coverage": 1,
+     "also_covered_by": [],
+     "portfolio": [],
+     "portfolio_note": "",
+     "image": "https://www.therobotreport.com/wp-content/uploads/2024/04/karcher-KIRA-CV601-featured-web-2.jpg"
+    },
+    {
+     "id": "beijingmovestobarhumanoidrobotsfromsteal",
+     "category": "humanoids",
+     "type": "trend",
+     "region": "China",
+     "company": "Beijing regulators",
+     "amount_usd_m": null,
+     "headline": "China moves to bar humanoid robots from emotional manipulation",
+     "summary": "Beijing is moving to stop humanoid robots from manipulating users' emotions and is drafting mandatory ethics rules for humanoids.",
+     "why_it_matters": "Concierge and guest-engagement robots sourced from China may need behaviour changes, so operators should watch for compliance updates.",
+     "source": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/newsletters/2026-12-11/china-drafts-ai-rules-barring-humanoid-robots-from-forming-emotional-bonds",
+     "published": "2026-12-08",
+     "coverage": 6,
+     "also_covered_by": [
+      "Futurism",
+      "BigGo Finance",
+      "www.wam.ae"
+     ],
+     "portfolio": [],
+     "portfolio_note": ""
+    },
+    {
+     "id": "robotsarethelatestcasualtyintheuschinaai",
+     "category": "physical_ai",
+     "type": "trend",
+     "region": "Global",
+     "company": "US–China",
+     "amount_usd_m": null,
+     "headline": "Bloomberg: robots are the latest casualty in the US-China AI fight",
+     "summary": "Bloomberg reports robotics has become a front in US-China technology competition, alongside a House panel review of export controls.",
+     "why_it_matters": "Fleets reliant on Chinese hardware face continuing supply and software-support uncertainty, so dual sourcing is prudent.",
+     "source": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/newsletters/2026-12-08/china-targets-us-ai-lead-with-new-humanoid-robot-export-controls",
+     "published": "2026-12-08",
+     "coverage": 1,
+     "also_covered_by": [],
+     "portfolio": [],
+     "portfolio_note": ""
+    }
+   ],
+   "vendor_watch": [
+    {
+     "vendor": "Cargo X / Noon",
+     "oem": "Neolix",
+     "status": "deployed",
+     "status_label": "Launched",
+     "use_cases": [
+      "Autonomous Delivery Vans"
+     ],
+     "models": [
+      "Neolix X3"
+     ],
+     "sites": [
+      "Al Raha Gardens",
+      "Golf Gardens"
+     ],
+     "mentions": 1,
+     "post_ids": [],
+     "signal": "positive",
+     "note": "",
+     "signal_by": "headlines",
+     "article": {
+      "title": "Neolix and Tiong Nam Sign MoU to Deploy Level-4 Autonomous Logistics in Malaysia",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTXB4azFKSnZLaVRoei1oRmY5eGdnbmhRTDBYWWVockx5c3A5WVRxcE0tTlpyRzJ5QjlTMTlIVDdvSWlfT2VRVXpvbnkxWldUdzJOcHNRWkdUUTJUWXlrRXNGVlpHNDRZc210WmZGbldNajliSmZLMnJ4OGJmaDltanJCY2pTQlExS2RGZnNoa2UxWjQyYkVWRW5SYkU0ZDJDM0FnTnQzQWxJT00xa0t3RzM3QUdmaVROLUI1RmM1V0VtZE5ObzlGelQ2bzBPUktiaFhJYVFkUXE?oc=5",
+      "source": "PR Newswire"
+     }
+    },
+    {
+     "vendor": "Pudu",
+     "oem": "",
+     "status": "deployed",
+     "status_label": "Launched",
+     "use_cases": [
+      "Concierge Service",
+      "Floor Scrubbing and Sweeping"
+     ],
+     "models": [
+      "10× cleaning robots (model mix to be confirmed)",
+      "16× cleaning robots (model mix to be confirmed)",
+      "1× CC1 Pro, 1× MT1 Max",
+      "1× CC1 Pro, 1× MT1 Max, 1× BG1 Pro",
+      "1× cleaning robot (model to be confirmed)",
+      "1× cleaning robots (model mix to be confirmed)",
+      "2× CC1 Pro, 1× MT1 Max, 1× BG1 Pro",
+      "2× cleaning robots (model mix to be confirmed)",
+      "3× CC1 Pro, 1× MT1 Max",
+      "3× cleaning robots (model mix to be confirmed)",
+      "4× CC1 Pro, 2× MT1 Max, 2× BG1 Pro",
+      "4× cleaning robots (model mix to be confirmed)",
+      "5× cleaning robots (model mix to be confirmed)",
+      "9× cleaning robots (model mix to be confirmed)",
+      "Bellabot Pro"
+     ],
+     "sites": [
+      "International Tower",
+      "ADGM Square",
+      "Al Maryah Tower",
+      "Yas Place",
+      "Aldar Square",
+      "Al Rayanna",
+      "The Bridges",
+      "Mamsha Al Saadiyat",
+      "Gate & Arc Towers",
+      "Al Zeina",
+      "Sun & Sky Tower",
+      "Saadiyat Beach Residences",
+      "Al Muneera",
+      "Yas Golf Collection",
+      "Waters Edge",
+      "Noya Plaza",
+      "Aldar Estates Office · Yas Mall",
+      "Aldar HQ",
+      "Masdar City",
+      "Saadiyat Grove",
+      "Shams Boutik",
+      "Eastern Mangroves",
+      "Muneera Retail (Al Muneera Beach Plaza)",
+      "Gardens Plaza"
+     ],
+     "mentions": 3,
+     "post_ids": [],
+     "signal": "mention",
+     "note": "",
+     "signal_by": "headlines",
+     "article": {
+      "title": "Pudu Robotics Debuts Upgraded PUDU D9 Humanoid, Showcases Multi-Robot \"Smart Mall\" at GITEX GLOBAL 2026",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQckp1SldURWFSNEJwbWFGbmxnWEs0YkFrY29OR2RfUERIdGVkZzBFZjhsbjNPQnBmY3FiajRtMXAzWGJ2YW9KQ0gzaW5GQlRRSzdoQmlJdGVUbTJ5Q3BSNF9RLVI1U0VqWjZMM0hZNzBHUFFmTG5LOXVjcXBPakRjN3ZwTTgxa2RneHNvcVRqNkxzUUZhckgzenhCekZuMS1XNmhIX2Q4NkpBRGVpS2piUmtMYw?oc=5",
+      "source": "TMCnet"
+     }
+    },
+    {
+     "vendor": "AD Robotics",
+     "oem": "",
+     "status": "deployed",
+     "status_label": "Launched",
+     "use_cases": [
+      "Community Delivery Bot",
+      "Security Patrolling"
+     ],
+     "models": [
+      "ADR Delivery Bot",
+      "ADR Quadruped"
+     ],
+     "sites": [
+      "Ansam",
+      "Noya Luma"
+     ],
+     "mentions": 0,
+     "post_ids": [],
+     "signal": "none",
+     "note": "",
+     "signal_by": "",
+     "article": null
+    },
+    {
+     "vendor": "BarqAir",
+     "oem": "",
+     "status": "deployed",
+     "status_label": "Launched",
+     "use_cases": [
+      "Drone Façade Cleaning"
+     ],
+     "models": [
+      "Cleaning Drone (4 units)"
+     ],
+     "sites": [
+      "Yas Place"
+     ],
+     "mentions": 0,
+     "post_ids": [],
+     "signal": "none",
+     "note": "",
+     "signal_by": "",
+     "article": null
+    },
+    {
+     "vendor": "Falcon Tech Robotics",
+     "oem": "",
+     "status": "deployed",
+     "status_label": "Launched",
+     "use_cases": [
+      "Concierge, Hospitality and Advertising"
+     ],
+     "models": [
+      "KODY"
+     ],
+     "sites": [
+      "The Galleria"
+     ],
+     "mentions": 0,
+     "post_ids": [],
+     "signal": "none",
+     "note": "",
+     "signal_by": "",
+     "article": null
+    },
+    {
+     "vendor": "Pudu + other",
+     "oem": "",
+     "status": "deployed",
+     "status_label": "Launched",
+     "use_cases": [
+      "Floor Scrubbing and Sweeping"
+     ],
+     "models": [
+      "1× cleaning robots (model mix to be confirmed)",
+      "2× CC1 Pro, 1× MT1 Max, 1× External Sweeper",
+      "2× cleaning robots (model mix to be confirmed)",
+      "3× cleaning robots (model mix to be confirmed)",
+      "4× cleaning robots (model mix to be confirmed)",
+      "6× cleaning robots (model mix to be confirmed)",
+      "7× cleaning robots (model mix to be confirmed)",
+      "8× cleaning robots (model mix to be confirmed)"
+     ],
+     "sites": [
+      "Pearl British Academy",
+      "Muna British Academy",
+      "Bateen World Academy",
+      "Al Ain British Academy",
+      "Yasmina British Academy",
+      "Mamoura British Academy",
+      "Cranleigh Abu Dhabi",
+      "Noya British School",
+      "Yasmina American School",
+      "Rugby School Dubai",
+      "Eastern Mangroves"
+     ],
+     "mentions": 0,
+     "post_ids": [],
+     "signal": "none",
+     "note": "",
+     "signal_by": "",
+     "article": null
+    },
+    {
+     "vendor": "TBC",
+     "oem": "",
+     "status": "deployed",
+     "status_label": "Launched",
+     "use_cases": [
+      "Crawler Façade Cleaning"
+     ],
+     "models": [
+      "3× façade-cleaning crawlers (vendor to be confirmed)"
+     ],
+     "sites": [
+      "Daman House · Capital Centre"
+     ],
+     "mentions": 0,
+     "post_ids": [],
+     "signal": "none",
+     "note": "",
+     "signal_by": "",
+     "article": null
+    }
+   ],
+   "viral": [
+    {
+     "platform": "YouTube livestream; clips on X, Instagram, YouTube Shorts",
+     "date": "2026-12-10",
+     "title": "IShowSpeed's robot livestream in Shenzhen",
+     "category": "humanoids",
+     "views_reported": "40M+ (one video)",
+     "views_source": "Sina via News Minimalist (12 Dec); Virlo via GSM Global News reports ~1.5M views/hour. Not independently checked.",
+     "what_shows": "A humanoid copying the streamer's moves including a backflip, a robot getting back up after being kicked, a sprint he won against Tiangong Ultra, and robots copying two boxers.",
+     "what_behind": "The copying robot was remote-controlled via EngineAI's Parallel Space system. Sina says FRL Boxing Stars, EngineAI, Tiangong and UBTech organised it, with clips designed to go viral. A linked store claims 30M+ yuan sales, unchecked.",
+     "checks": {
+      "real": "yes",
+      "autonomous": "no",
+      "corroborated": "yes",
+      "deployed": "no",
+      "gcc": "unknown"
+     },
+     "verdict": "hype",
+     "fit": "Low",
+     "portfolio_match": "Falcon Tech KODY (guest engagement at The Galleria)",
+     "action": "Ignore",
+     "leadership_line": "It was a staged, remote-controlled stunt, so it says nothing about robots working on their own in our buildings.",
+     "assessed_from": "Articles and posts; video not watched",
+     "video_url": "https://www.youtube.com/shorts/ecWIGm5qHXw",
+     "corroboration": [
+      {
+       "label": "TMZ",
+       "url": "https://www.tmz.com/2026/12/10/ishowspeed-races-robot-in-china/"
+      },
+      {
+       "label": "Yahoo",
+       "url": "https://www.yahoo.com/entertainment/celebrity/articles/ishowspeed-outruns-fastest-chinese-robot-131301322.html"
+      },
+      {
+       "label": "GSM Global News",
+       "url": "https://gsmglobalnews.com/article/d20261211-speedrobot1.html"
+      },
+      {
+       "label": "News Minimalist",
+       "url": "https://www.newsminimalist.com/articles/how-chinas-influencer-economy-turns-viral-robot-clips-into-millions-in-sales-05fb0002"
+      }
+     ]
+    },
+    {
+     "platform": "YouTube (UBTech channel)",
+     "date": "2026-12-13",
+     "title": "UBTECH Walker S3: From the factory floor to a rescue drill",
+     "category": "humanoids",
+     "views_reported": "Not verified",
+     "views_source": "No view count found; UBTech shares rose 5.2% on 14 Dec (Longbridge)",
+     "what_shows": "Several Walker S3 humanoids in a simulated mine or cave rescue: finding routes, delivering supplies, carrying stretchers and helping people climb in narrow, dusty, low-light spaces.",
+     "what_behind": "Company's own content, labelled no speed-up or AI generation. The accident was staged; the description says it is a capability test, not a deployment. Autonomy claims are the company's. TechRadar calls it mainly a factory robot.",
+     "checks": {
+      "real": "yes",
+      "autonomous": "unknown",
+      "corroborated": "no",
+      "deployed": "no",
+      "gcc": "unknown"
+     },
+     "verdict": "watch",
+     "fit": "Low",
+     "portfolio_match": "AD Robotics ADR Quadruped (patrols at Noya Luma)",
+     "action": "Watch",
+     "leadership_line": "It's a genuine but staged company demo; until it works on a real site, it's one to watch, not buy.",
+     "assessed_from": "Articles; video not watched",
+     "video_url": "https://www.youtube.com/watch?v=lKEU4cPfdQc",
+     "corroboration": [
+      {
+       "label": "TechRadar",
+       "url": "https://www.techradar.com/science/robotics/ubtech-walker-s3-robot-stars-in-cave-rescue-mission-1-7m-tall-humanoid-shown-carrying-stretchers-and-giving-miners-leg-ups-to-safety"
+      },
+      {
+       "label": "Longbridge",
+       "url": "https://longbridge.com/en/news/308613928"
+      }
+     ]
+    },
+    {
+     "platform": "CCTV footage; shared on X",
+     "date": "2026-12-03",
+     "title": "Norinco humanoid robot soldier at Airshow China, Zhuhai",
+     "category": "security",
+     "views_reported": "Not verified",
+     "views_source": "No view count found",
+     "what_shows": "An armoured humanoid saluting, ducking and crawling; in CCTV footage it places a demolition charge and signals to three four-legged robot wolves.",
+     "what_behind": "A prototype by state-backed Norinco. CCTV showed it remote-controlled by an operator in a motion-tracking suit. Reuters says it may be years from combat use.",
+     "checks": {
+      "real": "yes",
+      "autonomous": "no",
+      "corroborated": "yes",
+      "deployed": "no",
+      "gcc": "unknown"
+     },
+     "verdict": "hype",
+     "fit": "Low",
+     "portfolio_match": "AD Robotics ADR Quadruped",
+     "action": "Ignore",
+     "leadership_line": "It's a Chinese military prototype; Reuters says it's likely years from combat use, and it has no bearing on our security patrols.",
+     "assessed_from": "Articles; video not watched",
+     "video_url": "",
+     "corroboration": [
+      {
+       "label": "The Star",
+       "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/04/china-unveils-humanoid-military-robot-ahead-of-zhuhai-air-show"
+      },
+      {
+       "label": "Tribune (Reuters)",
+       "url": "https://tribune.com.pk/story/2644947/humanoid-robot-soldier-wows-china-air-show-but-combat-use-may-be-years-away"
+      },
+      {
+       "label": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/11/china-shows-armed-humanoid-robots-are-these-the-soldiers-of-tomorrow"
+      },
+      {
+       "label": "Interesting Engineering",
+       "url": "https://interestingengineering.com/ai-robotics/china-humanoid-soldier-robot-wolves"
+      }
+     ]
+    }
+   ],
+   "challengers": [
+    {
+     "name": "Gausium",
+     "category": "cleaning",
+     "what": "Floor-cleaning robot maker; direct alternative to Pudu.",
+     "scores": {
+      "funding": 0,
+      "deployments": 4,
+      "scale": 3,
+      "partners": 2,
+      "gcc": 0
+     },
+     "why": "Greenville schools case (110+ robots, 40+ schools) is a benchmark and leverage for our 8 pending Pudu sites.",
+     "source": {
+      "label": "Gausium case study (vendor)",
+      "url": "https://gausium.com/case/greenville-county-schools/"
+     },
+     "total": 9,
+     "verdict": "watch"
+    },
+    {
+     "name": "Figure AI",
+     "category": "humanoids",
+     "what": "Best-evidenced humanoid maker; named BMW Spartanburg pilot.",
+     "scores": {
+      "funding": 0,
+      "deployments": 3,
+      "scale": 2,
+      "partners": 3,
+      "gcc": 0
+     },
+     "why": "Benchmark for humanoids, but no sign of a route to the GCC.",
+     "source": {
+      "label": "Robotics Progress",
+      "url": "https://roboticsprogress.com/robots/figure-03"
+     },
+     "total": 8,
+     "verdict": "watch"
+    },
+    {
+     "name": "UBTech",
+     "category": "humanoids",
+     "what": "Listed humanoid and physical AI maker; no named customers found.",
+     "scores": {
+      "funding": 3,
+      "deployments": 1,
+      "scale": 1,
+      "partners": 1,
+      "gcc": 0
+     },
+     "why": "Could eventually compete with KODY in concierge roles, but evidence so far is demos.",
+     "source": {
+      "label": "Longbridge",
+      "url": "https://longbridge.com/en/news/308617186"
+     },
+     "total": 6,
+     "verdict": "ignore"
+    },
+    {
+     "name": "Matic Robots",
+     "category": "cleaning",
+     "what": "Home cleaning robot maker teasing a two-armed home robot for spring 2027.",
+     "scores": {
+      "funding": 0,
+      "deployments": 1,
+      "scale": 0,
+      "partners": 1,
+      "gcc": 0
+     },
+     "why": "Possible resident service in our communities; spring 2027 product, so watch only.",
+     "source": {
+      "label": "Technology.org",
+      "url": "https://www.technology.org/2026/12/14/matic-two-armed-home-robot-teaser-spring-2027/"
+     },
+     "total": 2,
+     "verdict": "ignore"
+    }
+   ],
+   "matrix": [
+    {
+     "category": "construction",
+     "readiness": 30,
+     "relevance": 70,
+     "hype": 35,
+     "substance": 35,
+     "reason": "Promise Robotics raised $40M; few scaled deployments found."
+    },
+    {
+     "category": "facade",
+     "readiness": 40,
+     "relevance": 80,
+     "hype": 30,
+     "substance": 45,
+     "reason": "Two pilots running; no new vendor news this week."
+    },
+    {
+     "category": "inspection",
+     "readiness": 65,
+     "relevance": 55,
+     "hype": 50,
+     "substance": 65,
+     "reason": "Drones in government use; Auterion raised $150M."
+    },
+    {
+     "category": "cleaning",
+     "readiness": 85,
+     "relevance": 95,
+     "hype": 35,
+     "substance": 85,
+     "reason": "Our largest deployment; Gausium and Kärcher/Brain Corp show scale."
+    },
+    {
+     "category": "security",
+     "readiness": 45,
+     "relevance": 65,
+     "hype": 65,
+     "substance": 40,
+     "reason": "Mostly police and military showcases; few private-site deployments."
+    },
+    {
+     "category": "delivery",
+     "readiness": 60,
+     "relevance": 80,
+     "hype": 70,
+     "substance": 60,
+     "reason": "400+ autonomous vehicles in Abu Dhabi; some items only tests."
+    },
+    {
+     "category": "humanoids",
+     "readiness": 15,
+     "relevance": 35,
+     "hype": 95,
+     "substance": 25,
+     "reason": "Viral but remote-controlled; real deployments are pilots."
+    },
+    {
+     "category": "physical_ai",
+     "readiness": 25,
+     "relevance": 40,
+     "hype": 80,
+     "substance": 40,
+     "reason": "Heavy funding and acquisitions; thin deployment evidence."
+    }
+   ],
+   "research_meta": {
+    "searches": 15,
+    "sources": 126
+   }
+  },
   {
    "id": "2026-W50",
    "label": "Week 50 · 7 Dec 2026",
